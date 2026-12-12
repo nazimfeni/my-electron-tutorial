@@ -1,0 +1,16 @@
+{
+  "name": "daily-notes",
+  "productName": "Daily Notes",
+  "version": "1.0.0",
+  "description": "Capstone of Electron in 30 days: a notes app with search, export, reminders and a tray icon",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "playwright test",
+    "package": "electron-forge package",
+    "make": "electron-forge make"
+  },
+  "devDependencies": {
+    "electron": "^45.7.0"
+  }
+}

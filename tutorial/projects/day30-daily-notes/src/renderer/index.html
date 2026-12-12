@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self'">
+  <link rel="stylesheet" href="styles.css">
+  <title>Daily Notes</title>
+</head>
+<body>
+  <aside>
+    <div class="top">
+      <input id="search" type="search" placeholder="Search · খুঁজুন">
+      <button id="new" title="New note (Ctrl+N)">+ New</button>
+    </div>
+    <ul id="list"></ul>
+  </aside>
+
+  <main>
+    <div id="empty" class="empty">
+      <h2>No note selected</h2>
+      <p>Press Ctrl+N or click “+ New” to write your first note.</p>
+      <p>নতুন নোট লিখতে Ctrl+N চাপুন।</p>
+    </div>
+
+    <div id="editor" hidden>
+      <input id="title" placeholder="Title · শিরোনাম">
+      <textarea id="body" placeholder="Write here… এখানে লিখুন…"></textarea>
+      <footer>
+        <span id="status">Saved</span>
+        <span class="spacer"></span>
+        <label>Remind in <input id="mins" type="number" min="1" value="10"> min</label>
+        <button id="remind">Remind</button>
+        <button id="export">Export .md</button>
+        <button id="delete" class="danger">Delete</button>
+        <button id="save" class="primary">Save</button>
+      </footer>
+    </div>
+  </main>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

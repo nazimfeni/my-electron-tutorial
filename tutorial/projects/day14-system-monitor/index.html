@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self'">
+  <link rel="stylesheet" href="styles.css">
+  <title>System Monitor</title>
+</head>
+<body>
+  <header>
+    <h1>System Monitor</h1>
+    <p id="host">…</p>
+  </header>
+
+  <section class="card">
+    <h2>Memory · মেমরি</h2>
+    <div class="bar"><div id="memBar"></div></div>
+    <p id="memText">…</p>
+    <canvas id="spark" width="440" height="70"></canvas>
+  </section>
+
+  <section class="grid">
+    <div class="card"><h2>CPU</h2><p id="cpu">…</p></div>
+    <div class="card"><h2>Uptime · চালু আছে</h2><p id="uptime">…</p></div>
+  </section>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

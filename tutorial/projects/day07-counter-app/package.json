@@ -1,0 +1,12 @@
+{
+  "name": "counter-app",
+  "version": "1.0.0",
+  "description": "Project 1 of Electron in 30 days: a counter that remembers its value",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^45.7.0"
+  }
+}

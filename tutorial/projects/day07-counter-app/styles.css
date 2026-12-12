@@ -1,0 +1,44 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #00463c;
+  color: #fff;
+  font-family: system-ui, 'Hind Siliguri', sans-serif;
+  user-select: none;
+}
+
+.counter { text-align: center; }
+.label { margin: 0; opacity: .8; }
+
+#count {
+  font-size: 96px;
+  margin: 8px 0 24px;
+  font-variant-numeric: tabular-nums;
+}
+
+.row { display: flex; gap: 10px; justify-content: center; }
+
+button {
+  min-width: 64px;
+  height: 52px;
+  border: 0;
+  border-radius: 12px;
+  font-size: 22px;
+  background: #e6f5c8;
+  color: #00463c;
+  cursor: pointer;
+}
+button:hover { background: #fff; }
+
+#reset {
+  font-size: 16px;
+  background: transparent;
+  color: #fff;
+  border: 1px solid #ffffff66;
+}
+
+.hint { opacity: .6; font-size: 13px; margin-top: 20px; }

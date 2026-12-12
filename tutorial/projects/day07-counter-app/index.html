@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self'">
+  <link rel="stylesheet" href="styles.css">
+  <title>Counter</title>
+</head>
+<body>
+  <main class="counter">
+    <p class="label">Count · গণনা</p>
+    <h1 id="count">0</h1>
+    <div class="row">
+      <button id="minus" aria-label="Minus">−</button>
+      <button id="reset">Reset</button>
+      <button id="plus" aria-label="Plus">+</button>
+    </div>
+    <p class="hint">Keys: ↑ ↓ 0</p>
+  </main>
+  <script src="renderer.js"></script>
+</body>
+</html>

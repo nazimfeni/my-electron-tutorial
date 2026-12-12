@@ -1,0 +1,12 @@
+{
+  "name": "system-monitor",
+  "version": "1.0.0",
+  "description": "Project 2 of Electron in 30 days: live memory, CPU and uptime",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^45.7.0"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "notes-editor",
+  "version": "1.0.0",
+  "description": "Project 3 of Electron in 30 days: a text editor with menus, dialogs and safe saving",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^45.7.0"
+  }
+}

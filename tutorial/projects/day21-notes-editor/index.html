@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self'">
+  <link rel="stylesheet" href="styles.css">
+  <title>Notes Editor</title>
+</head>
+<body>
+  <header class="toolbar">
+    <button data-action="new">New</button>
+    <button data-action="open">Open…</button>
+    <button data-action="save" class="primary">Save</button>
+    <span id="file">Untitled</span>
+  </header>
+
+  <textarea id="editor" spellcheck="true"
+            placeholder="Start typing… লেখা শুরু করুন…"></textarea>
+
+  <footer class="status">
+    <span id="stats">0 words · 0 characters</span>
+    <span id="dirty">● unsaved</span>
+  </footer>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
