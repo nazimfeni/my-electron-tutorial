@@ -4,15 +4,17 @@ A free, bilingual (English + বাংলা) course for building desktop apps w
 
 Electron দিয়ে ডেস্কটপ অ্যাপ তৈরির বিনামূল্যের দ্বিভাষিক (ইংরেজি + বাংলা) কোর্স। ৩০ দিনে প্রতিদিন একটি পাঠ, প্রায় এক ঘণ্টা করে। খালি ফোল্ডার থেকে শুরু করে শেষে একটি প্যাকেজ করা নোট অ্যাপ বানাবেন, যা Windows, macOS ও Linux-এ ইনস্টল হয়।
 
+**▶ Open the course · কোর্সটি খুলুন: https://nazimfeni.github.io/my-electron-tutorial/**
+
 ## Start learning · শেখা শুরু করুন
 
 | Format · ধরন | Where · কোথায় |
 | --- | --- |
-| Interactive page, with diagrams, quizzes, a progress tracker and a dated plan | [`docs/index.html`](docs/index.html): download the repository and open it in a browser |
+| Interactive page, with diagrams, quizzes, a progress tracker and a dated plan · ইন্টারঅ্যাকটিভ পেজ | **Online:** [nazimfeni.github.io/my-electron-tutorial](https://nazimfeni.github.io/my-electron-tutorial/)<br>Offline: open [`docs/index.html`](docs/index.html) in a browser |
 | Full text tutorial, readable on GitHub · পূর্ণ লিখিত টিউটোরিয়াল | [`docs/electron-30-days-tutorial.md`](docs/electron-30-days-tutorial.md) |
 | Complete, tested project code · সম্পূর্ণ প্রজেক্ট কোড | [`docs/projects/`](docs/projects/) |
 
-If GitHub Pages is enabled for this repository (Settings → Pages → branch `main`, folder `/docs`), the interactive page is also online at `https://nazimfeni.github.io/my-electron-tutorial/`.
+The website is served by GitHub Pages from the `docs/` folder on `main`, and updates automatically after each push.
 
 ## What each lesson contains · প্রতিটি পাঠে যা আছে
 
